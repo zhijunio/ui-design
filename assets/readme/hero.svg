@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">ui-design — Runnable product UI prototypes</title>
+  <desc id="desc">A Codex skill workflow from product intent through design, planning, building, and review, shown beside desktop and mobile interface mockups.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="54" y1="22" x2="1145" y2="423" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F9FF"/>
+      <stop offset="1" stop-color="#F3F6FC"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="670" y1="60" x2="1090" y2="342" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#252C48"/>
+      <stop offset="1" stop-color="#171D34"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8794FF"/>
+      <stop offset="1" stop-color="#6655D9"/>
+    </linearGradient>
+    <filter id="shadow" x="606" y="30" width="552" height="365" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="14"/>
+      <feGaussianBlur stdDeviation="15"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.13 0 0 0 0 0.17 0 0 0 0 0.31 0 0 0 0.16 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#AAB2D0" fill-opacity=".45"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="438" rx="28" fill="url(#canvas)" stroke="#E2E6F2" stroke-width="2"/>
+  <circle cx="104" cy="79" r="57" fill="#E8EBFF"/>
+  <circle cx="104" cy="79" r="33" fill="#D8DEFF"/>
+  <path d="M82 79h44M104 57v44" stroke="#6978E5" stroke-width="2" stroke-linecap="round"/>
+  <rect x="516" y="33" width="120" height="84" fill="url(#dots)" opacity=".7"/>
+
+  <text x="60" y="174" fill="#64708D" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="2.1">CODEX SKILL · PRODUCT UI PROTOTYPING</text>
+  <text x="56" y="244" fill="#1D2541" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="58" font-weight="760" letter-spacing="-2.8">ui-design</text>
+  <text x="60" y="286" fill="#38425F" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="550">From product intent to runnable UI.</text>
+  <text x="60" y="316" fill="#66718D" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15">明确方向 · 规划流程 · 构建并检查真实交互</text>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing=".8">
+    <rect x="60" y="354" width="84" height="30" rx="15" fill="#E6E9FC"/><text x="78" y="373" fill="#4655B8">FRAME</text>
+    <path d="M150 369h20" stroke="#A1A9C4" stroke-width="1.5"/><path d="m167 365 4 4-4 4" stroke="#A1A9C4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="179" y="354" width="78" height="30" rx="15" fill="#E9EAF8"/><text x="197" y="373" fill="#525D91">PLAN</text>
+    <path d="M263 369h20" stroke="#A1A9C4" stroke-width="1.5"/><path d="m280 365 4 4-4 4" stroke="#A1A9C4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="292" y="354" width="82" height="30" rx="15" fill="#E8E9F5"/><text x="310" y="373" fill="#525D91">BUILD</text>
+    <path d="M380 369h20" stroke="#A1A9C4" stroke-width="1.5"/><path d="m397 365 4 4-4 4" stroke="#A1A9C4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="409" y="354" width="87" height="30" rx="15" fill="#E5F1ED"/><text x="426" y="373" fill="#307564">REVIEW</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="641" y="61" width="444" height="292" rx="18" fill="url(#screen)"/>
+    <path d="M659 61h408a18 18 0 0 1 18 18v25H641V79a18 18 0 0 1 18-18Z" fill="#303855"/>
+    <circle cx="663" cy="82" r="4" fill="#FF8D84"/><circle cx="678" cy="82" r="4" fill="#F1C66D"/><circle cx="693" cy="82" r="4" fill="#70C9A7"/>
+    <rect x="725" y="74" width="218" height="16" rx="8" fill="#222A43"/>
+    <text x="744" y="85" fill="#969FBA" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8">prototype.local / dashboard</text>
+
+    <rect x="658" y="117" width="89" height="218" rx="10" fill="#202741"/>
+    <rect x="673" y="132" width="42" height="7" rx="3.5" fill="#E2E6FA"/>
+    <rect x="673" y="155" width="59" height="23" rx="7" fill="#343D5F"/>
+    <rect x="681" y="163" width="6" height="6" rx="2" fill="#9DA8FF"/><rect x="694" y="163" width="30" height="5" rx="2.5" fill="#CFD4EA"/>
+    <rect x="681" y="192" width="7" height="7" rx="2" fill="#6B7591"/><rect x="695" y="193" width="32" height="5" rx="2.5" fill="#828BA5"/>
+    <rect x="681" y="216" width="7" height="7" rx="2" fill="#6B7591"/><rect x="695" y="217" width="27" height="5" rx="2.5" fill="#828BA5"/>
+    <rect x="681" y="240" width="7" height="7" rx="2" fill="#6B7591"/><rect x="695" y="241" width="34" height="5" rx="2.5" fill="#828BA5"/>
+    <circle cx="687" cy="308" r="10" fill="#414B70"/><rect x="704" y="304" width="26" height="5" rx="2.5" fill="#AAB2C9"/><rect x="704" y="313" width="18" height="4" rx="2" fill="#737D98"/>
+
+    <text x="765" y="135" fill="#F0F2FB" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="650">Inventory overview</text>
+    <text x="765" y="151" fill="#8D97B2" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8">What needs attention today?</text>
+    <rect x="1001" y="122" width="65" height="22" rx="7" fill="url(#accent)"/><text x="1013" y="136" fill="white" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8" font-weight="650">+ Reorder</text>
+
+    <rect x="765" y="165" width="91" height="49" rx="8" fill="#2A3350" stroke="#3B4564"/>
+    <text x="776" y="180" fill="#929CB8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="7">LOW STOCK</text>
+    <text x="776" y="201" fill="#F3F4FA" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="650">05</text>
+    <rect x="865" y="165" width="91" height="49" rx="8" fill="#2A3350" stroke="#3B4564"/>
+    <text x="876" y="180" fill="#929CB8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="7">EXPIRING</text>
+    <text x="876" y="201" fill="#F3F4FA" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="650">01</text>
+    <rect x="965" y="165" width="101" height="49" rx="8" fill="#2A3350" stroke="#3B4564"/>
+    <text x="976" y="180" fill="#929CB8" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="7">DRAFT TOTAL</text>
+    <text x="976" y="201" fill="#F3F4FA" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="650">¥ 486</text>
+
+    <rect x="765" y="227" width="301" height="105" rx="8" fill="#202741" stroke="#38415E"/>
+    <text x="777" y="244" fill="#9DA6BE" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="7" font-weight="650">INGREDIENT</text>
+    <text x="933" y="244" fill="#9DA6BE" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="7" font-weight="650">ON HAND</text>
+    <text x="1002" y="244" fill="#9DA6BE" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="7" font-weight="650">STATUS</text>
+    <path d="M777 251h277M777 276h277M777 301h277" stroke="#343D59" stroke-width="1"/>
+    <circle cx="784" cy="264" r="5" fill="#D9A777"/><text x="796" y="267" fill="#E2E5F0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8">Oat milk</text>
+    <text x="933" y="267" fill="#BEC5D9" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8">2.4 L</text>
+    <rect x="1002" y="257" width="43" height="14" rx="7" fill="#573B4A"/><text x="1010" y="267" fill="#F5A8A1" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="6.5">LOW</text>
+    <circle cx="784" cy="289" r="5" fill="#C8A35D"/><text x="796" y="292" fill="#E2E5F0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8">Vanilla syrup</text>
+    <text x="933" y="292" fill="#BEC5D9" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8">4 bottles</text>
+    <rect x="1002" y="282" width="43" height="14" rx="7" fill="#574E39"/><text x="1008" y="292" fill="#E8CE8E" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="6.5">SOON</text>
+    <circle cx="784" cy="314" r="5" fill="#8B9B78"/><text x="796" y="317" fill="#E2E5F0" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8">House blend</text>
+    <text x="933" y="317" fill="#BEC5D9" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8">8.0 kg</text>
+    <rect x="1002" y="307" width="43" height="14" rx="7" fill="#2E514E"/><text x="1010" y="317" fill="#91D4BE" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="6.5">GOOD</text>
+  </g>
+
+  <g>
+    <rect x="1030" y="145" width="118" height="230" rx="20" fill="#151B30" stroke="#BBC3DF" stroke-width="2"/>
+    <rect x="1038" y="153" width="102" height="214" rx="14" fill="#F9FAFE"/>
+    <rect x="1070" y="159" width="39" height="5" rx="2.5" fill="#D7DBE8"/>
+    <text x="1048" y="184" fill="#252C48" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="8" font-weight="700">Your kitchen</text>
+    <text x="1048" y="196" fill="#858DA5" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="5.5">Ideas from what you have</text>
+    <rect x="1048" y="207" width="82" height="56" rx="8" fill="#E8E4D9"/>
+    <circle cx="1074" cy="234" r="16" fill="#D9A576"/><circle cx="1102" cy="234" r="16" fill="#738970"/>
+    <rect x="1048" y="272" width="54" height="5" rx="2.5" fill="#343B55"/><rect x="1048" y="282" width="71" height="4" rx="2" fill="#C5CAD8"/>
+    <rect x="1048" y="295" width="82" height="1" fill="#E4E6EF"/>
+    <rect x="1048" y="305" width="37" height="34" rx="6" fill="#E7EDF4"/><rect x="1092" y="305" width="38" height="34" rx="6" fill="#F1E8E1"/>
+    <circle cx="1066" cy="319" r="8" fill="#819275"/><circle cx="1111" cy="319" r="8" fill="#D5A372"/>
+    <rect x="1048" y="347" width="82" height="4" rx="2" fill="#DADEEA"/>
+    <circle cx="1090" cy="353" r="1.8" fill="#6D75D9"/>
+  </g>
+
+  <circle cx="1132" cy="58" r="22" fill="#E1F1EC"/>
+  <path d="m1122 58 7 7 13-15" stroke="#4E9D82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

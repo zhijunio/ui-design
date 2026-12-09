@@ -1,5 +1,18 @@
 # UI Design
 
+<p align="center">
+  <img src="assets/readme/hero.svg" alt="ui-design：将产品想法变成可运行的界面原型" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/zhijunio/ui-design/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/zhijunio/ui-design?style=flat-square&amp;color=4f63d8&amp;label=stars"></a>
+  <a href="https://github.com/zhijunio/ui-design/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/zhijunio/ui-design?style=flat-square&amp;color=65708b"></a>
+  <img alt="Codex skill" src="https://img.shields.io/badge/Codex-skill-7755cc?style=flat-square">
+  <a href="https://github.com/zhijunio/ui-design/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/zhijunio/ui-design?style=flat-square&amp;color=65708b"></a>
+</p>
+
+<br>
+
 面向 Codex 等编码代理的产品界面设计技能：把产品想法整理成可运行、可检查、可讨论的前端原型。适用于探索或评审界面、页面集合、落地页和交互流程。
 
 本技能将原型视作小型前端项目，而不是静态效果图。除非用户明确要求在现有应用中实现，否则新探索应放在独立的原型目录中。
