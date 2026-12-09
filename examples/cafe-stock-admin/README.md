@@ -24,7 +24,3 @@ npm run dev
 库存 → 保持或修改低库存选择 → 审核补货量与供应商 → 创建本地采购草稿 → 在补货单页查看。
 
 搜索、状态筛选、行详情、供应商页面、数量编辑、清空选择和草稿创建均可交互。复选框与审核弹窗使用 shadcn Base UI；创建的是 React 会话内的本地草稿，不会发送真实采购请求，刷新页面会重置样例数据。
-
-## 设计参考与数据
-
-设计方向参考 VoltAgent 收录的 [Shopify DESIGN.md](https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/design-md/shopify/DESIGN.md)，只抽取交易页面的浅色画布、绿色状态与圆角控件思路。没有复制 Shopify 品牌资产。原料与供应商位于 `data/inventory.js`，表格状态、补货数量和小计均从同一份数据计算。
