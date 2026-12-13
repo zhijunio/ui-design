@@ -37,6 +37,7 @@ exclamation marks in product UI.
 
 ## Interface copy
 
+- Keep every line tied to a user decision, action, recovery, or necessary context. Remove subtitles, eyebrow labels, and notices that repeat nearby content; avoid generic assistant-like phrasing and retain only useful data-source or simulation disclosures.
 - **Buttons say the action:** "Save changes", "Send invitation", "创建项目" —
   not "OK", "Submit", "确定" when a specific verb exists.
 - **Labels describe:** "Work email" over "Email"; "收货地址" over "地址".

@@ -21,9 +21,30 @@ When comparing directions, change decisions the user can judge: the product meta
 
 Choose a comparison artifact proportional to the decision: use direction cards when prose is enough; use first-screen candidates with the same sample content when visual composition is hard to judge in prose; build full interactive alternatives when the user requests them or when the unresolved question is about behavior, navigation, or recovery.
 
+## Choose the opening format
+
+Choose the first screen based on what users came to do.
+
+- Start with useful content when users arrive to check, find, compare, or change something. This often fits dashboards, utilities, documentation, and news.
+- Use a full visual introduction when seeing the product, offer, or subject is part of understanding its value. Keep the next action visible and make the content after the introduction easy to reach.
+- Use a scroll driven scene when scrolling itself can explain a physical change, reveal ordered detail, or connect stages of a story. Give users a clear way to reach the useful content afterward.
+
+Check that the opening serves the primary task at the target viewport. Keep introductory material brief when users need to act immediately. Read [interaction guidance](interaction.md#plan-motion-that-conveys-information) before building a scroll driven scene.
+
 ## Distinguish alternatives
 
 When asked for options, vary decisions users can actually evaluate: information hierarchy, navigation model, density, content order, interaction pattern, or overall composition. Keep shared product requirements and content consistent so the comparison is meaningful. Do not make three colorways of one layout and call them three concepts.
+
+## Combine tasks or modes
+
+When a brief calls for two distinct modes, decide what users need to see together and whether the tasks have a natural order.
+
+- Use one consistent layout when both tasks fit the same hierarchy and interaction pattern.
+- Pair views on the same screen when users need to compare them or when a selection in one view changes the other.
+- Use tabs or routes when each task requires the full working area and users can focus on one at a time.
+- Use successive sections when one task naturally leads to the next and the user moves through them in order.
+
+Choose the first visible task and the order at narrower widths. Keep the controls and information needed for a decision close together. For linked or switched views, decide which selections, filters, and draft inputs users expect to carry across.
 
 ## Build a small design vocabulary
 
