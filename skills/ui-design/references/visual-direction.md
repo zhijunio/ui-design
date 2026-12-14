@@ -15,11 +15,17 @@ Ground those choices in the product's own material: its objects, language, place
 
 Useful tone families include editorial (content-led, typographic, often asymmetrical), precise minimal (aligned, dense where the work requires it, with restrained accents), atmospheric (dark or immersive surfaces with controlled light), and playful (friendly forms and color without sacrificing clarity). Treat these as starting points, not presets: map the user's words and product category to a tone, then choose type, shape, and color that fit it. Do not make a consumer product playful by default or a work tool cold by default.
 
-State the direction briefly before a substantial build so the user can redirect it early. If the brief leaves a material preference unresolved, show a small set of distinct directions before investing in detailed screens.
+Before a substantial build, state the recommended direction, the first-screen focus, the primary action where relevant, and how those choices support the task.
 
-When comparing directions, change decisions the user can judge: the product metaphor or approach, light/dark balance, information hierarchy, navigation, display typography, accent family, density, or composition. Keep the product goal and representative content stable. If the user delegates or asks you to proceed, recommend a direction and continue rather than blocking on a choice.
+## Compare directions
 
-Choose a comparison artifact proportional to the decision: use direction cards when prose is enough; use first-screen candidates with the same sample content when visual composition is hard to judge in prose; build full interactive alternatives when the user requests them or when the unresolved question is about behavior, navigation, or recovery.
+Honor the number of alternatives and the format the user requests. Otherwise, use the smallest artifact that lets the user judge the choice. Make the options differ in ways that matter to that decision, such as information hierarchy, composition, or interaction.
+
+- Use short direction cards when words can explain the difference. Give each card a first-screen focus, a description of the relevant tradeoff, and a reason to choose it. Recommend the best fit for the task.
+- Use side-by-side first screens when the user needs to see the composition. Show the same representative content, starting state, and viewport. For a layout-only comparison, keep the visual language and controls consistent.
+- Use small interactive samples when the difference depends on an action, navigation, feedback, or recovery. Give each sample the same starting scenario and cover the steps needed to judge the difference.
+
+Keep confirmed product behavior and shared requirements consistent. Once a direction is selected, develop that direction into the runnable prototype. Build multiple full alternatives when the user requests that deliverable.
 
 ## Choose the opening format
 
@@ -30,10 +36,6 @@ Choose the first screen based on what users came to do.
 - Use a scroll driven scene when scrolling itself can explain a physical change, reveal ordered detail, or connect stages of a story. Give users a clear way to reach the useful content afterward.
 
 Check that the opening serves the primary task at the target viewport. Keep introductory material brief when users need to act immediately. Read [interaction guidance](interaction.md#plan-motion-that-conveys-information) before building a scroll driven scene.
-
-## Distinguish alternatives
-
-When asked for options, vary decisions users can actually evaluate: information hierarchy, navigation model, density, content order, interaction pattern, or overall composition. Keep shared product requirements and content consistent so the comparison is meaningful. Do not make three colorways of one layout and call them three concepts.
 
 ## Combine tasks or modes
 
@@ -73,8 +75,14 @@ Before drawing a divider or wrapping content in a bordered card, ask what it com
 
 This is a design check, not a ban. Grids in maps, diagrams, tables, wireframes, and engineering tools may carry meaning or be part of the requested visual language.
 
-## Use imagery with intent
+## Choose imagery before layout when it sets the composition
 
-Images should carry product meaning, establish atmosphere, or show the thing the user is choosing. Use supplied or project-owned images where possible. If using remote images, check that the preview can load them and add a fallback. Use a neutral, clearly labeled placeholder when the final asset is unavailable; avoid fake photos made from gradients and icons.
+For every image, decide whether it shows an object the user needs to identify, explains a relationship, or sets the tone. If no image has a clear role, leave it out.
+
+When an image determines the first-screen composition, choose or produce the intended asset before finalizing the layout. Match its crop and aspect ratio to the intended container, then inspect it in the rendered page at its real display size. Do not use a gradient or generic icon as a stand-in for a meaningful photograph, illustration, map, or product image.
+
+Choose from user-provided or project-owned assets first. Use another source or produce an asset when it fits the direction and is available for the task. Use a clearly labeled neutral placeholder while the final image is unavailable, and report when the placeholder limits review. Do not present sample imagery as evidence of a real product, person, place, or service.
+
+When comparing layouts or visual directions, hold the image set and export quality consistent so the composition is the variable users judge. Check each image's loading, crop, subject placement, and text contrast in the rendered layout. Add a fallback when a remote image may fail to load.
 
 For more detail on typography, color, content, texture, and whitespace, inspect the relevant project design documentation or design-system source before inventing rules.

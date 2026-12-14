@@ -70,13 +70,21 @@ size.
 - **Weight contrast:** heading and body differ by at least 300 (400 body → 700
   heading, or a 200–300 light display). 500 next to 600 reads as undecided.
 - **Tracking:** tighten large display (`letter-spacing: -0.02em` to `-0.04em`);
-  loosen small uppercase labels slightly. Never loosen body text.
+  keep glyphs distinct and derive the value from the face and size. Use normal
+  spacing for controls, small labels, and body text unless the reference calls
+  for a measured adjustment. Loosen small uppercase labels slightly; never
+  loosen body text.
 - **Line height:** display 1.0–1.15 (1.0 minimum for all-caps), body 1.5–1.65.
 - **Measure:** running text 45–75 characters wide (`max-w-prose` ≈ 65ch).
 - **Numbers:** `tabular-nums` on every column of figures, price list, table and
   stat that updates.
 
 ## Headlines
+
+Use native heading levels in document order. A heading's visual size does not
+determine its semantic level: do not skip levels to match a type scale, and do
+not use a heading element only to style text. Style each level with the intended
+type role instead.
 
 - Aim for ≤ 7 words / ≤ 50 characters when you write the headline yourself. A
   long headline at display size is a strong generated tell; shorten it before

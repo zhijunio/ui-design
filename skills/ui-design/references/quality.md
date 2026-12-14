@@ -2,9 +2,27 @@
 
 Use this after a meaningful screen or interaction change and before handing off a prototype.
 
+## Run repeatable browser checks
+
+Start with the changed routes and representative states at the target viewport and a relevant narrow size. Reuse the project's browser checks where available and use the browser's inspection tools for the rest.
+
+- Compare the document's scrollable width with the viewport width. If the page scrolls horizontally, locate the element causing it. A wide table or carousel can scroll inside its own container when the page and its controls still fit as intended.
+- Check that the images expected in each state load. Scroll lazy-loaded images into view before checking them. For a missing image, inspect the failed request or resolved asset path when the browser exposes it.
+- Check for console errors and uncaught exceptions from page load through the primary interaction. Capture the exact error and the route or action that reproduces it. When comparing a change with a baseline, identify errors already present there.
+
+Record the route or screen, state or reproduction steps, viewport size, and result. After fixing a defect, repeat the same check under the same conditions. Record any check the available tools could not perform.
+
+## Capture and deliver screenshots
+
+Capture screenshots that demonstrate the screens and states needed to review the requested work. Use the requested or project-defined viewport. When the task spans device sizes, capture a representative primary view at each relevant size. When it spans interaction states, capture the primary result and the one or two states material to the design decision, such as an empty state, error recovery, or saved confirmation. Capture a full page only when the page's section order or overall rhythm needs review.
+
+For a before-and-after comparison, keep the viewport and state the same. After revisions, refresh only evidence affected by the change. Recheck other screens when a shared component, token, or asset could affect them.
+
+Save screenshots with the task's existing review evidence or in its established output location. In the handoff, link each screenshot and identify its viewport and visible state. Include any comparison assumptions and note when an unavailable browser or interaction prevented evidence capture.
+
 ## Inspect the rendered screens
 
-At the intended viewport size, check:
+After the repeatable checks, inspect the following aspects of the rendered screens at the intended viewport size.
 
 - Alignment: related labels, controls, columns, and cards share sensible edges and baselines.
 - Wrapping: navigation, buttons, tabs, and short labels do not wrap or clip unexpectedly; long content wraps where intended.
@@ -12,13 +30,21 @@ At the intended viewport size, check:
 - Rhythm: spacing, type hierarchy, corners, borders, and elevation follow a coherent system.
 - Contrast: text and controls remain legible on their actual surfaces, including muted, disabled, and status colors.
 - Assets: images and icons load, have useful crops and dimensions, and do not leave broken or empty slots.
-- Responsive behavior: the layout remains usable at the requested viewport and a narrower width when relevant.
+- Responsive behavior: check the requested viewport and a relevant narrow width. Check any intermediate width where the layout changes between columns and a stack. On a short phone viewport, scroll to the end and check that fixed or sticky controls leave the last content and actions reachable.
 - Whitespace and containment: each border, divider, shadow, or card wrapper has a clear job. Remove enclosing decoration that repeats grouping already expressed by spacing, alignment, or surface tone.
 - Direction consistency: the chosen visual direction is visible in the rendered page, and alternatives differ in hierarchy, structure, or interaction rather than only color.
 
 Inspect every changed screen in the browser or preview. A clean build does not prove that the layout is correct.
 
+When the design uses a screenshot reference, apply the [acceptance checks for its intended use](design-systems.md#use-a-screenshot-reference). Record the comparison viewport, visible state, and any assumptions needed to interpret the reference.
+
 Compare panel edges, heading baselines, control rows, table columns, and repeated spacing in the rendered view. When something is off, trace the relevant grid, flex alignment, gap, padding, and computed styles before adjusting it. Check narrow layouts for labels or controls clipped at container edges.
+
+When the page has a [sidebar](taste/app/shell.md#sidebar-alignment-and-density), compare its icon and label columns across the header, nav groups, and footer. Check that long labels clear trailing controls and that the sidebar header aligns with the main top bar when they share a band.
+
+For a [collapsible rail](taste/app/shell.md#collapse-to-an-icon-rail), toggle it in both directions and reverse mid-transition. Tab through the collapsed links to check their names and visible focus. With reduced motion enabled, confirm the state changes without a slide or fade.
+
+If [scrollbar changes](interaction.md#prevent-layout-shifts-when-scrollbars-change) can shift the layout, test in an environment with classic scrollbars. Add or expand rows until the pane overflows and compare the position of its trailing values and actions. Open and close a scroll-locking dialog or drawer and compare the page content and fixed controls. Check a short page or non-scrolling shell for an unnecessary empty gutter.
 
 Check that map labels, callouts, and moving markers remain legible and do not cover each other at the start, key transitions, and end of a route animation.
 
@@ -34,12 +60,7 @@ When CSS transitions are present, inspect the changed transition rules. Name the
 
 When a screen uses Canvas, check that its backing resolution accounts for `devicePixelRatio` and updates when the canvas size changes. Inspect the rendered canvas on a high density display for blurry lines or text. At the target and narrow viewport widths, check that labels and callouts stay inside the visible canvas or reposition cleanly.
 
-Three rendering failures deserve a specific pass because source inspection often misses them:
-
-1. **Misalignment:** compare shared edges, baselines, columns, and repeated controls in the rendered screen.
-2. **Unintended wrapping:** check headlines, navigation, buttons, tabs, labels, and table cells at their actual widths.
-3. **Styles or icons that resolve to nothing:** an unknown utility class, missing CSS token, or failed icon name can leave an element with default styling or no visible glyph while the source looks plausible. Inspect every icon and token-colored surface, including elements you did not just edit.
-4. **The rest:** inspect the actual image for clipping, missing assets, unexpected overflow, contrast loss, and any other difference between source intent and rendered output.
+Check that icons and styles resolve in the browser. An unknown utility class, missing CSS token, or failed icon name can leave an element with default styling or no visible glyph while the source looks plausible. Inspect the icons and token-colored surfaces on the changed screens.
 
 When a rendered style is missing or differs from the source intent, inspect the element's computed styles and matching CSS rules. Check selector specificity, source order, and shorthand declarations for rules that override the intended value.
 
@@ -62,11 +83,12 @@ If a build or route fails, confirm the browser is showing the current build rath
 ## Check behavior and accessibility
 
 - Complete the primary path with mouse or touch, and with keyboard where supported.
-- Confirm buttons, links, inputs, dialogs, tabs, and menus use appropriate semantics and focus states.
+- Confirm buttons, links, inputs, dialogs, tabs, and menus use appropriate semantics and focus states. Tab through the page to check that sticky headers and action bars leave the focused control and its indicator visible.
 - Check that modal or popover behavior has an expected close path and that disabled controls look disabled.
 - For forms, give each control a programmatic label and use suitable input types, `inputmode`, and `autocomplete`. Keep paste and autofill available. Associate field errors with their inputs, focus the first invalid field on submit, and announce asynchronous status changes when they are not otherwise conveyed to assistive technology.
 - Confirm the prototype communicates simulated behavior instead of suggesting a real external operation occurred.
 - Check that the shared shell is implemented once and that navigation does not reset state the user expects to keep.
+- If the prototype promises that an edit survives reload, change a recognizable value through the UI, complete the save action, and reload. Reopen the saved record through its normal entry point and verify the exact value. If the prototype supports failed saves, exercise one and check the feedback, the integrity of the last successful save, and the intended recovery path.
 - If the prototype uses motion, test with `prefers-reduced-motion: reduce`. Confirm that nonessential motion is reduced or removed and that users can still reach the same information and complete the same actions.
 
 ## Fix from evidence

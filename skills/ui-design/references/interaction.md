@@ -37,6 +37,31 @@ Use local component state for prototype behavior. Do not add timers or fake netw
 
 The browser canvas is not the interaction preview: use the rendered app. Verify interactions in the browser and inspect source only to explain a specific behavior that the preview cannot exercise.
 
+## Prevent layout shifts when scrollbars change
+
+Use `scrollbar-gutter: stable` where a classic scrollbar appearing or
+disappearing would move content sideways. It reserves space with classic
+scrollbars. Overlay scrollbars continue to take up no layout space.
+
+- **List, table, or queue.** Apply it to the scrolling pane, such as the
+  wrapper with `overflow-y: auto`. Keep the rule on the pane when the app
+  shell fills the viewport and only its panels scroll.
+- **Page-level dialog or drawer.** If locking document scroll moves the page,
+  apply it to `html` so the viewport keeps the same gutter while locked. Keep
+  one compensation method. Check computed padding and margins during the
+  lock if the dialog library already compensates for scrollbar width. Align
+  full-width headers and fixed controls to the content edge before and after
+  opening the overlay.
+- **Centered content.** Use `stable both-edges` only when a single gutter
+  visibly shifts the center. A single gutter preserves more room in dense
+  tables and sidebars.
+
+With classic scrollbars, `stable` can reserve space even when
+`overflow: hidden` hides the scrollbar. A fixed shell or a short page can
+therefore show an empty gutter when the rule is applied to `html`. Use the
+[preview checks](quality.md#inspect-the-rendered-screens) for the affected layout.
+[CSS Overflow specification](https://drafts.csswg.org/css-overflow-3/#scrollbar-gutter-property)
+
 ## Keep interaction proportional
 
 Interactive product screens should support the primary path end to end. Static posters, slides, and illustrations should stay static unless the user asks otherwise. Do not add hover-only behavior for a control that also needs to work by keyboard or touch.

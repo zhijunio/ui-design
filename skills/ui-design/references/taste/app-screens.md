@@ -3,11 +3,13 @@
 Read when the product type is `desktop`, `mobile` or `watch` (a watch also reads `app/watch.md`, which
 overrides the phone numbers below): dashboards, admin and back
 office, analytics, settings and billing, inboxes and queues, wallets, builders,
-the detail page of one object. A product page that shows its interface is a
-landing page; the interface fragments on it follow this file for their insides.
+the detail page of one object. When a landing page shows an interface, show
+the part of the screen that demonstrates the task. Crop or reflow it to keep
+labels and key values readable on a phone. Show fewer rows if the full screen
+would be too small.
 
-Numbers are from taste-skill v2's study of 23 real product screens (see
-`./UPSTREAM.md`); **house rule** marks what goes past it. This file holds what
+Numbers are from [taste-skill's study of 23 desktop product screens](UPSTREAM.md#taste-skill).
+Rules marked **house rule** extend beyond that study. This file holds what
 every screen needs. The selected direction holds its idea, tokens, type, and layout.
 Without a direction sheet, read the parts you need from `app/`:
 `shell`, `kpis`, `charts`, `tables`, `forms`, `values` (type and colour), `phone`, `navigation` (the phone bar), `watch` (Apple Watch).
